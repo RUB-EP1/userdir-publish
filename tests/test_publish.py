@@ -279,7 +279,7 @@ def describe_use_ssh():
             ("ssh", "web.example.edu", True, True),
         ],
     )
-    def it_picks_the_transport(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+    def it_picks_the_transport(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
         project: Path,
         user_config: Path,
         tmp_path: Path,

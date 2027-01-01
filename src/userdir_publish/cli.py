@@ -20,7 +20,7 @@ RESUME_HINT = "Rerun to resume: files that were already copied are not sent agai
 
 
 @app.command()
-def main(  # ruff: ignore[too-many-arguments]
+def main(  # ruff: ignore[too-many-parameters]
     source: Annotated[
         str | None,
         typer.Argument(help="Directory with the built website.", show_default=False),
