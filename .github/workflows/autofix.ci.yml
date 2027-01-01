@@ -21,4 +21,4 @@ permissions:
 
 jobs:
   autofix:
-    uses: ComPWA/actions/.github/workflows/autofix.ci.yml@a024afbb9e182bea4924a73fc60ae59462849ebb # v4.2.0
+    uses: ComPWA/actions/.github/workflows/autofix.ci.yml@bab61e08d650c36af46e9eb5ce126902fbe32d41 # v4.2.3
